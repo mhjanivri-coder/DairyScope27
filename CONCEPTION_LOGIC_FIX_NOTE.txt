@@ -1,0 +1,5 @@
+Fixed conception analytics logic.
+- AI totals are counted from AI dates.
+- Conceptions are counted from conception dates (or conceived AI date when conception date is missing).
+- Quarter-wise, bull-wise, nth-AI, and annual conception summaries now use the same corrected conception logic.
+- Strengthened visible-animal behavior so registry switches blank the working animal context in non-matching subsections.
